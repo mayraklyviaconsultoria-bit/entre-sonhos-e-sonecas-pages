@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Entre Sonhos e Sonecas · Mayra Klyvia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --az:#3D7099;--az-l:#E8F3FA;--az-m:#B8D6EC;--az-d:#275478;
+  --la:#B8A5CC;--la-l:#EEE8F5;--la-d:#6B4F88;
+  --cr:#FAFAF7;--ar:#EAE4D8;--ar-d:#B8AFA0;
+  --te:#3A3028;--te-m:#635648;--te-s:#96836E;
+  --br:#FFFFFF;
+  --s:'Cormorant Garamond',Georgia,serif;
+  --n:'DM Sans',sans-serif;
+}
+html{scroll-behavior:smooth}
+body{background:var(--cr);font-family:var(--n);color:var(--te);line-height:1.75;-webkit-font-smoothing:antialiased}
+.w{max-width:520px;margin:0 auto;padding:0 22px}
+.c{text-align:center}
+.ey{font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--az);text-align:center;display:block}
+.dv{width:40px;height:1px;background:var(--az);opacity:.35;margin:0 auto}
+.s1{font-family:var(--s);font-size:clamp(38px,8vw,56px);font-weight:300;line-height:1.12;color:var(--te)}
+.s1 em{font-style:italic;color:var(--az-d)}
+.s2{font-family:var(--s);font-size:clamp(26px,5.5vw,38px);font-weight:300;line-height:1.22;color:var(--te)}
+.s2 em{font-style:italic;color:var(--az-d)}
+.s3{font-family:var(--s);font-size:clamp(20px,4vw,28px);font-weight:300;line-height:1.32;color:var(--te)}
+.s3 em{font-style:italic;color:var(--az-d)}
+.si{font-family:var(--s);font-style:italic;font-size:17px;font-weight:300;color:var(--te-m);line-height:1.85}
+.bd{font-size:15px;color:var(--te-m);line-height:1.95;margin-bottom:14px}
+.mu{font-size:12px;color:var(--te-s)}
+.sec{padding:60px 0}.sec-sm{padding:44px 0}
+.bg-w{background:var(--br);margin:0 -22px;padding-left:22px;padding-right:22px}
+.bg-a{background:var(--ar);margin:0 -22px;padding-left:22px;padding-right:22px}
+.bg-az{background:var(--az-l);margin:0 -22px;padding-left:22px;padding-right:22px}
+.bg-la{background:var(--la-l);margin:0 -22px;padding-left:22px;padding-right:22px}
+.bg-te{background:var(--te);margin:0 -22px;padding-left:22px;padding-right:22px}
+
+/* CTA */
+.cta{display:block;background:var(--az-d);color:#fff;font-family:var(--n);font-size:11.5px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;padding:18px 22px;border-radius:3px;cursor:pointer;border:none;width:100%;text-align:center;max-width:360px;margin:0 auto;text-decoration:none;transition:background .25s,transform .15s}
+.cta:hover{background:var(--te);transform:translateY(-1px)}
+.cta-n{font-size:11.5px;color:var(--te-s);text-align:center;margin-top:10px;font-style:italic}
+
+/* PULL QUOTE */
+.pq-blk{font-family:var(--s);font-style:italic;font-size:19px;font-weight:300;color:var(--az-d);border-left:2px solid var(--az);padding:4px 0 4px 20px;line-height:1.6;margin:24px 0}
+
+/* HERO */
+.hero-tag{display:inline-block;background:var(--az-l);color:var(--az-d);font-size:10px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;padding:5px 14px;border-radius:20px;margin-bottom:24px}
+
+/* BENEFÍCIOS */
+.ben-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px;max-width:460px;margin-left:auto;margin-right:auto}
+.ben-card{background:var(--br);border:1px solid var(--az-m);border-radius:12px;padding:16px 14px}
+.ben-icon{font-size:18px;margin-bottom:8px}
+.ben-title{font-family:var(--s);font-size:15px;font-weight:500;color:var(--te);margin-bottom:4px;line-height:1.3}
+.ben-desc{font-size:12px;color:var(--te-m);line-height:1.6}
+
+/* SINTOMAS */
+.sym-ul{list-style:none;margin:24px auto 0;max-width:460px}
+.sym-li{font-family:var(--s);font-size:16.5px;font-weight:300;color:var(--te-m);padding:14px 0;border-bottom:1px solid var(--ar);display:flex;gap:14px;align-items:flex-start;line-height:1.65}
+.sym-li:last-child{border-bottom:none}
+.sym-d{width:5px;height:5px;min-width:5px;border-radius:50%;background:var(--az);opacity:.55;margin-top:11px}
+
+/* MITOS */
+.cre-c{background:var(--br);border:1px solid var(--az-m);border-radius:12px;padding:22px;margin-bottom:12px;max-width:480px;margin-left:auto;margin-right:auto}
+.cre-lb{font-size:9px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;margin-bottom:8px}
+.cre-lb.mi{color:var(--te-s)}.cre-lb.vd{color:var(--az-d)}
+.cre-tx{font-family:var(--s);font-size:16px;font-weight:300;color:var(--te-m);line-height:1.55}
+.cre-tx.st{text-decoration:line-through;color:var(--ar-d);font-size:15px}
+.cre-sep{height:1px;background:var(--ar);margin:12px 0}
+
+/* MÉTODO */
+.met-li{display:flex;gap:16px;align-items:flex-start;padding:20px 0;border-bottom:1px solid var(--ar)}
+.met-li:last-child{border-bottom:none}
+.met-num{font-family:var(--s);font-size:28px;font-weight:300;color:var(--az-m);line-height:1;min-width:28px;padding-top:3px}
+.met-nm{font-family:var(--s);font-size:17px;font-weight:400;color:var(--te);margin-bottom:4px;line-height:1.3}
+.met-d{font-size:13px;color:var(--te-m);line-height:1.75}
+
+/* MÓDULOS */
+.mod-li{display:flex;gap:18px;align-items:flex-start;padding:22px 0;border-bottom:1px solid var(--ar)}
+.mod-li:last-child{border-bottom:none}
+.mod-n{font-family:var(--s);font-size:30px;font-weight:300;color:var(--az-m);line-height:1;min-width:32px;padding-top:3px}
+.mod-nm{font-family:var(--s);font-size:17px;font-weight:400;color:var(--te);margin-bottom:5px;line-height:1.3}
+.mod-d{font-size:13px;color:var(--te-m);line-height:1.75}
+
+/* TRANSFORMAÇÃO */
+.tr-ul{list-style:none;margin:28px auto 0;max-width:420px;text-align:left}
+.tr-li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid rgba(200,184,216,.2);font-size:14px;color:var(--ar);line-height:1.6}
+.tr-li:last-child{border-bottom:none}
+.tr-ck{color:var(--la);flex-shrink:0;font-size:13px;margin-top:2px}
+
+/* VISÃO FUTURA */
+.cine-block{background:rgba(255,255,255,.06);border:1px solid rgba(197,221,240,.2);border-radius:12px;padding:22px;margin-bottom:12px;max-width:460px;margin-left:auto;margin-right:auto}
+.cine-label{font-size:10px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--az-m);margin-bottom:8px;display:block}
+.cine-scene{font-family:var(--s);font-size:16px;font-style:italic;font-weight:300;color:var(--ar-d);line-height:1.7}
+
+/* DEPOIMENTOS */
+.dp-c{background:var(--br);border:1px solid var(--ar);border-radius:14px;padding:24px;margin-bottom:16px}
+.dp-tag{display:inline-block;background:var(--az-l);color:var(--az-d);font-size:9px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;padding:4px 11px;border-radius:20px;margin-bottom:14px}
+.dp-tx{font-family:var(--s);font-style:italic;font-size:17px;font-weight:300;color:var(--te-m);line-height:1.8;margin-bottom:14px}
+.dp-au{font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--te-s)}
+
+/* PARA QUEM */
+.pq-ul{list-style:none;margin:20px auto 0;max-width:460px}
+.pq-li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--ar);font-size:14px;color:var(--te-m);line-height:1.6}
+.pq-li:last-child{border-bottom:none}
+.ck{color:var(--az-d);flex-shrink:0;font-weight:500}
+.xk{color:var(--ar-d);flex-shrink:0;font-weight:500}
+
+/* BÔNUS */
+.bn-c{background:var(--br);border:1px solid var(--az-m);border-radius:12px;padding:22px;margin-bottom:12px}
+.bn-tg{display:inline-block;background:var(--az-l);color:var(--az-d);font-size:9px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;padding:3px 10px;border-radius:20px;margin-bottom:12px}
+.bn-nm{font-family:var(--s);font-size:17px;font-weight:400;color:var(--te);margin-bottom:7px;line-height:1.3}
+.bn-d{font-size:13px;color:var(--te-m);line-height:1.75}
+.bn-w{font-size:12px;color:var(--az-d);font-style:italic;margin-top:10px;padding-top:10px;border-top:1px solid var(--az-m)}
+
+/* ANCORAGEM */
+.anc-row{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid var(--ar);font-size:13px;color:var(--te-m)}
+.anc-row:last-child{border-bottom:none}
+.anc-v{font-family:var(--s);font-size:14px;color:var(--ar-d);text-decoration:line-through;flex-shrink:0;margin-left:10px}
+.anc-tot{display:flex;justify-content:space-between;align-items:center;padding:14px 0 0;border-top:1px solid var(--az-m);margin-top:4px}
+
+/* PREÇO */
+.pr-big{font-family:var(--s);font-size:54px;font-weight:300;color:var(--ar);line-height:1}
+.pr-big span{font-size:20px;vertical-align:super;color:var(--az-m);margin-right:2px}
+.gar{background:rgba(74,127,165,.15);border-radius:8px;padding:14px 16px;margin-top:18px;font-size:13px;color:#a8cde3;line-height:1.65}
+.gar strong{color:var(--ar);font-weight:500}
+
+/* INCLUSOS */
+.inc-li{list-style:none}
+.inc-li li{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--ar);font-size:13px;color:var(--te-m);line-height:1.55}
+.inc-li li:last-child{border-bottom:none}
+.ic{color:var(--az);flex-shrink:0;font-weight:500}
+
+/* FAQ */
+.fq-it{border-bottom:1px solid var(--ar)}.fq-it:last-child{border-bottom:none}
+.fq-btn{width:100%;background:none;border:none;cursor:pointer;padding:18px 0;text-align:left;display:flex;align-items:flex-start;gap:14px}
+.fq-btn:hover .fq-q{color:var(--az-d)}
+.fq-ml{font-size:9px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--te-s);margin-bottom:5px;line-height:1}
+.fq-q{font-family:var(--s);font-size:16px;font-weight:400;color:var(--te);line-height:1.4;transition:color .2s}
+.fq-ch{color:var(--ar-d);font-size:14px;flex-shrink:0;margin-top:14px;transition:transform .22s}
+.fq-ch.op{transform:rotate(180deg);color:var(--az)}
+.fq-body{overflow:hidden;transition:max-height .32s ease;max-height:0}
+.fq-body.op{max-height:700px}
+.fq-in{padding:0 0 20px;border-top:1px solid var(--az-m)}
+.fq-a{font-size:14.5px;color:var(--te-m);line-height:1.9;margin-bottom:12px;margin-top:16px}
+.fq-a:last-child{margin-bottom:0}
+.fq-nt{background:var(--az-l);border-radius:8px;padding:12px 14px;font-size:12px;color:var(--az-d);line-height:1.65;margin-top:12px}
+.fq-nt strong{font-weight:500}
+
+/* CARTA */
+.lt-tx{font-family:var(--s);font-size:19px;font-weight:300;color:var(--te-m);line-height:2;margin-bottom:22px}
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     1. HERO
+══════════════════════════════════════ -->
+<div class="w">
+<section class="sec c" style="padding-top:72px;padding-bottom:56px">
+  <span class="hero-tag">Curso online · sono infantil · 0 a 24 meses</span>
+  <h1 class="s1 c" style="margin:0 auto 22px;max-width:460px">
+    Você não precisa continuar<br><em>sobrevivendo às noites.</em>
+  </h1>
+  <p class="si c" style="max-width:400px;margin:0 auto 28px;font-size:17px;line-height:1.85">
+    Um caminho respeitoso e aplicável à vida real — para ajudar seu bebê a dormir melhor e você finalmente conseguir descansar de verdade.
+  </p>
+  <div class="dv" style="margin-bottom:28px"></div>
+  <p class="bd c" style="max-width:380px;margin:0 auto 36px;font-size:14px;line-height:2">
+    O <em style="font-family:var(--s);font-style:italic;color:var(--az-d)">Entre Sonhos e Sonecas</em> foi criado para mães que já tentaram de tudo e precisam de direção — não de mais pressão. Um percurso humano, gradual, que respeita o seu bebê e cabe na sua vida real.
+  </p>
+  <!-- Autoridade discreta -->
+  <div style="display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin-bottom:36px">
+    <span style="font-size:11px;color:var(--te-s);letter-spacing:.06em">+300 famílias acompanhadas</span>
+    <span style="font-size:11px;color:var(--ar-d)">·</span>
+    <span style="font-size:11px;color:var(--te-s);letter-spacing:.06em">Bebês de 0 a 24 meses</span>
+    <span style="font-size:11px;color:var(--ar-d)">·</span>
+    <span style="font-size:11px;color:var(--te-s);letter-spacing:.06em">Abordagem respeitosa</span>
+  </div>
+  <a href="#oferta" class="cta">Quero começar esse caminho</a>
+  <p class="cta-n">Acesso imediato · 1 ano de acesso · 7 dias de garantia</p>
+</section>
+</div>
+
+<!-- ══════════════════════════════════════
+     2. O QUE VOCÊ VAI COMEÇAR A PERCEBER
+══════════════════════════════════════ -->
+<div class="bg-az">
+<div class="w">
+<section class="sec-sm">
+  <span class="ey" style="margin-bottom:20px">O que muda na prática</span>
+  <h2 class="s2 c" style="max-width:400px;margin:0 auto 10px">O que você vai começar<br>a <em>perceber</em></h2>
+  <p class="si c" style="max-width:360px;margin:0 auto 32px;font-size:15px">Transformações concretas, no dia a dia, no ritmo do seu bebê.</p>
+
+  <ul class="sym-ul" style="max-width:440px">
+    <li class="sym-li"><span class="sym-d"></span>Menos despertares por associação — noites que começam a ganhar continuidade.</li>
+    <li class="sym-li"><span class="sym-d"></span>Mais facilidade para iniciar o sono, sem depender de rituais exaustivos.</li>
+    <li class="sym-li"><span class="sym-d"></span>Sonecas mais longas e previsíveis — tempo real de descanso para vocês dois.</li>
+    <li class="sym-li"><span class="sym-d"></span>Menos dependência exclusiva de colo, peito ou embalo para adormecer.</li>
+    <li class="sym-li"><span class="sym-d"></span>Um bebê mais descansado, mais regulado, mais leve ao longo do dia.</li>
+    <li class="sym-li"><span class="sym-d"></span>Noites mais tranquilas para toda a família — não só para o bebê.</li>
+    <li class="sym-li"><span class="sym-d"></span>Mais segurança na condução da rotina — menos improviso, mais presença.</li>
+    <li class="sym-li"><span class="sym-d"></span>Menos ansiedade quando chega a hora de dormir.</li>
+  </ul>
+
+  <div style="max-width:400px;margin:36px auto 0">
+    <div class="pq-blk" style="text-align:left">
+      Porque quando existe direção, o sono deixa de parecer um caos impossível de resolver.
+    </div>
+  </div>
+</section>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     3. IDENTIFICAÇÃO / DOR
+══════════════════════════════════════ -->
+<div class="bg-w">
+<div class="w">
+<section class="sec" style="padding-bottom:20px">
+  <span class="ey" style="margin-bottom:28px">Você se reconhece aqui?</span>
+  <h2 class="s2 c" style="max-width:420px;margin:0 auto 14px">Existe uma exaustão<br>que <em>ninguém fotografa.</em></h2>
+  <p class="si c" style="max-width:380px;margin:0 auto 40px;font-size:15px">Ela não aparece nos stories. Mas você a conhece muito bem.</p>
+
+  <!-- Bloco emocional / cenas -->
+  <div style="max-width:460px;margin:0 auto">
+
+    <!-- Emocional -->
+    <div style="margin-bottom:28px">
+      <p class="ey" style="text-align:left;margin-bottom:18px;color:var(--te-s)">O que você sente</p>
+      <ul class="sym-ul" style="margin-top:0">
+        <li class="sym-li"><span class="sym-d"></span>Ansiedade quando começa a anoitecer. O sol descendo virou um gatilho — não um descanso.</li>
+        <li class="sym-li"><span class="sym-d"></span>Você não descansa nem quando ele dorme. Já está esperando o próximo despertar.</li>
+        <li class="sym-li"><span class="sym-d"></span>E às vezes bate a culpa por não aguentar mais. Por estar no limite.</li>
+      </ul>
+    </div>
+
+    <!-- Físico -->
+    <div style="margin-bottom:28px">
+      <p class="ey" style="text-align:left;margin-bottom:18px;color:var(--te-s)">O que acontece no seu corpo</p>
+      <ul class="sym-ul" style="margin-top:0">
+        <li class="sym-li"><span class="sym-d"></span>Você acorda cansada — independente de quantas horas dormiu.</li>
+        <li class="sym-li"><span class="sym-d"></span>O corpo dói de tanto segurar, embalar, amamentar em posições impossíveis.</li>
+        <li class="sym-li"><span class="sym-d"></span>A cabeça parece pesada demais. Pensar custa um esforço que você não tem mais.</li>
+      </ul>
+    </div>
+
+    <!-- Mental -->
+    <div style="margin-bottom:28px">
+      <p class="ey" style="text-align:left;margin-bottom:18px;color:var(--te-s)">O que passa pela sua cabeça</p>
+      <ul class="sym-ul" style="margin-top:0">
+        <li class="sym-li"><span class="sym-d"></span>Você passa o dia calculando janelas de sono, rezando para a soneca dar certo.</li>
+        <li class="sym-li"><span class="sym-d"></span>Pesquisa às 3h da manhã, com o bebê no colo, tentando alguma resposta que faça sentido.</li>
+        <li class="sym-li"><span class="sym-d"></span>Uma voz diz que outras mães estão dando conta. Que talvez o problema seja você. Não é — mas essa voz não para.</li>
+      </ul>
+    </div>
+
+    <!-- Relacional -->
+    <div style="margin-bottom:28px">
+      <p class="ey" style="text-align:left;margin-bottom:18px;color:var(--te-s)">O que está acontecendo ao redor</p>
+      <ul class="sym-ul" style="margin-top:0">
+        <li class="sym-li"><span class="sym-d"></span>Tudo depende exclusivamente de você. O bebê só dorme no seu colo, só acalma no seu peito. É lindo — e é pesado demais.</li>
+        <li class="sym-li"><span class="sym-d"></span>O relacionamento foi sendo empurrado para depois. As conversas ficaram curtas. O cansaço tomou o espaço de vocês.</li>
+      </ul>
+    </div>
+
+    <!-- Prático -->
+    <div style="margin-bottom:8px">
+      <p class="ey" style="text-align:left;margin-bottom:18px;color:var(--te-s)">O que o dia a dia virou</p>
+      <ul class="sym-ul" style="margin-top:0">
+        <li class="sym-li"><span class="sym-d"></span>Tomar banho antes da soneca acabar virou uma corrida. Comer sentada, uma conquista.</li>
+        <li class="sym-li"><span class="sym-d"></span>Você parou de planejar qualquer coisa. A vida encolheu para caber dentro das janelas de sono.</li>
+        <li class="sym-li"><span class="sym-d"></span>A noite é sempre a mesma sequência: acorda, peito, embalo, berço, acorda de novo. E você já nem sabe que horas são.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+</div>
+</div>
+
+<div class="w">
+<section class="sec c" style="padding-top:48px;padding-bottom:52px">
+  <p class="s3 c" style="max-width:400px;margin:0 auto 20px">Você ama seu filho com tudo que tem.<br>E ainda assim está <em>exausta.</em></p>
+  <p class="bd c" style="max-width:360px;margin:0 auto 0;line-height:2">Essas duas coisas podem coexistir — e nenhuma diz nada sobre quem você é como mãe. O que aconteceu é que ninguém te ensinou como o sono realmente funciona. Você foi tentando no escuro, sem mapa, com amor de sobra e informação de menos.</p>
+  <div style="max-width:360px;margin:24px auto 0">
+    <div class="pq-blk">Não era falta de dedicação. Era falta de direção.</div>
+  </div>
+  <p style="font-family:var(--s);font-style:italic;font-size:15px;color:var(--az-d);text-align:center;margin:28px auto 0;max-width:340px;line-height:1.75">Existe um caminho mais leve pra isso.</p>
+</section>
+</div>
+
+<!-- ══════════════════════════════════════
+     PROVA EMOCIONAL PÓS-SINTOMAS
+══════════════════════════════════════ -->
+<div class="bg-az">
+<div class="w">
+<section class="sec-sm">
+  <p class="si c" style="max-width:360px;margin:0 auto 24px;font-size:14px;color:var(--te-s);letter-spacing:.01em">O que outras mães sentiram antes de começar</p>
+  <div class="dp-c" style="max-width:460px;margin:0 auto 14px">
+    <span class="dp-tag">Sentiu exatamente isso</span>
+    <p class="dp-tx">"O que estou vivendo agora era pra mim uma realidade muito distante na minha mente. Mesmo às vezes não conseguindo emendar o ciclo, ou acordando cedo demais — o progresso foi muito, muito grande."</p>
+    <p class="dp-au">Suelânia · mãe da Olívia, 10 meses</p>
+  </div>
+  <div class="dp-c" style="max-width:460px;margin:0 auto 0">
+    <span class="dp-tag">Quando o caos é real</span>
+    <p class="dp-tx">"Havia um mês estávamos vivendo um verdadeiro caos — sonecas curtas só no colo, sem conseguir estabelecer rotina, e de madrugada ela ficava acordada por 2 horas chorando. A gente desesperado sem saber o que fazer. E então procuramos ajuda."</p>
+    <p class="dp-au">Pais da Elizabeth · consultoria iniciada aos 3 meses</p>
+  </div>
+</section>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     4. QUEBRA DE CRENÇAS
+══════════════════════════════════════ -->
+<div class="bg-a">
+<div class="w">
+<section class="sec-sm">
+  <span class="ey" style="margin-bottom:24px">Antes de avançar</span>
+  <h2 class="s2 c" style="max-width:420px;margin:0 auto 14px">O que você acredita<br>que <em>pode estar te prendendo</em></h2>
+  <p class="si c" style="max-width:380px;margin:0 auto 36px;font-size:15px">Algumas crenças parecem verdades — mas são apenas o que o cansaço faz a gente pensar.</p>
+
+  <div class="cre-c" style="border-left:3px solid var(--ar-d);border-radius:0 12px 12px 0">
+    <p class="cre-lb mi" style="font-size:10px;letter-spacing:.22em">— Mito</p>
+    <p class="cre-tx st" style="font-size:16px;font-style:italic">"Meu bebê nunca vai aprender a dormir."</p>
+    <div class="cre-sep"></div>
+    <p class="cre-lb vd" style="font-size:10px;letter-spacing:.22em">— Verdade</p>
+    <p class="cre-tx" style="font-size:15px;line-height:1.75">O sono é um aprendizado. Mesmo bebês extremamente dependentes conseguem desenvolver novas associações quando existe condução adequada e constância. O que falta não é capacidade — é direção.</p>
+  </div>
+
+  <div class="cre-c" style="border-left:3px solid var(--ar-d);border-radius:0 12px 12px 0">
+    <p class="cre-lb mi" style="font-size:10px;letter-spacing:.22em">— Mito</p>
+    <p class="cre-tx st" style="font-size:16px;font-style:italic">"Se eu ensinar meu bebê a dormir, vou traumatizá-lo."</p>
+    <div class="cre-sep"></div>
+    <p class="cre-lb vd" style="font-size:10px;letter-spacing:.22em">— Verdade</p>
+    <p class="cre-tx" style="font-size:15px;line-height:1.75">É possível construir autonomia no sono com acolhimento, presença e respeito emocional. Conduzir seu bebê com cuidado não é abandono — é um dos atos mais amorosos que existem.</p>
+  </div>
+
+  <div class="cre-c" style="border-left:3px solid var(--ar-d);border-radius:0 12px 12px 0">
+    <p class="cre-lb mi" style="font-size:10px;letter-spacing:.22em">— Mito</p>
+    <p class="cre-tx st" style="font-size:16px;font-style:italic">"Só melhora quando crescer."</p>
+    <div class="cre-sep"></div>
+    <p class="cre-lb vd" style="font-size:10px;letter-spacing:.22em">— Verdade</p>
+    <p class="cre-tx" style="font-size:15px;line-height:1.75">Muitas dificuldades de sono podem ser ajustadas antes disso — com rotina, previsibilidade e condução correta. Esperar não é a única opção. Agir com as informações certas é sempre mais leve do que aguardar o tempo passar.</p>
+  </div>
+
+  <div style="max-width:460px;margin:28px auto 0">
+    <div class="pq-blk">O sono do seu bebê não é um destino fixo. É um ponto de partida que pode mudar — com a condução certa.</div>
+  </div>
+
+  <!-- Prova: "achei que nunca aconteceria comigo" -->
+  <div class="dp-c" style="max-width:460px;margin:28px auto 0;border-color:var(--la);background:var(--la-l)">
+    <span class="dp-tag" style="background:var(--la-l);color:var(--la-d)">"Eu achei que isso era impossível pra minha realidade"</span>
+    <p class="dp-tx" style="font-size:15px">"Tinha muita dúvida de iniciar e medo de não conseguir colocar em prática as orientações, porém, com essa decisão, hoje posso dizer que mudou demais os meus dias. Às vezes penso como queria ter iniciado antes."</p>
+    <p class="dp-au">Luciana · mãe da Maria Isabela</p>
+  </div>
+  <div class="dp-c" style="max-width:460px;margin:14px auto 0;border-color:var(--la);background:var(--la-l)">
+    <span class="dp-tag" style="background:var(--la-l);color:var(--la-d)">"Mesmo desconfiando no começo"</span>
+    <p class="dp-tx" style="font-size:15px">"No início as adaptações foram muito difíceis e eu já queria desistir no primeiro dia. Mas com o apoio do meu esposo seguimos em frente — e hoje colhemos muitos frutos."</p>
+    <p class="dp-au">Pais da Elizabeth · consultoria iniciada aos 3 meses</p>
+  </div>
+
+</section>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     4B. ESTRUTURA POR TRÁS DO SONO
+══════════════════════════════════════ -->
+<div class="bg-w">
+<div class="w">
+<section class="sec">
+  <span class="ey" style="margin-bottom:20px">O que sustenta a mudança</span>
+  <h2 class="s2 c" style="max-width:440px;margin:0 auto 14px">O sono não melhora por acaso.<br><em>Existe estrutura por trás.</em></h2>
+  <p class="si c" style="max-width:400px;margin:0 auto 40px;font-size:15px">Cada melhora que você vai perceber tem uma razão. Uma lógica. Um passo que veio antes. Quando você entende isso, a incerteza vai embora — e o que fica é direção.</p>
+
+  <div style="max-width:480px;margin:0 auto">
+
+    <!-- Pilar 1 -->
+    <div style="background:var(--az-l);border-radius:14px;padding:26px 24px;margin-bottom:14px">
+      <p style="font-size:20px;margin-bottom:10px">🌙</p>
+      <p style="font-family:var(--s);font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--az-d);margin-bottom:10px">1. Estrutura biológica do sono</p>
+      <p style="font-family:var(--s);font-size:18px;font-weight:400;color:var(--te);margin-bottom:10px;line-height:1.35">Por que o horário importa tanto quanto o método</p>
+      <p style="font-size:13px;color:var(--te-m);line-height:1.85">O bebê tem janelas de sono — períodos biológicos em que o corpo está preparado para descansar. Quando essas janelas são ignoradas, o sono se fragmenta, a noite fica caótica e nada parece funcionar. Ajustar horários, respeitar as necessidades reais de cada faixa etária e evitar o excesso de cansaço é o primeiro passo para qualquer mudança sustentável.</p>
+    </div>
+
+    <!-- Pilar 2 -->
+    <div style="background:var(--la-l);border-radius:14px;padding:26px 24px;margin-bottom:14px">
+      <p style="font-size:20px;margin-bottom:10px">🌙</p>
+      <p style="font-family:var(--s);font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--la-d);margin-bottom:10px">2. Associações do sono</p>
+      <p style="font-family:var(--s);font-size:18px;font-weight:400;color:var(--te);margin-bottom:10px;line-height:1.35">O que está por trás da dependência — e como mudar isso com gentileza</p>
+      <p style="font-size:13px;color:var(--te-m);line-height:1.85">Quando um bebê só adormece no peito, no colo ou com a presença da mãe, ele não está sendo difícil — está utilizando a única forma que conhece para chegar ao sono. Associações são aprendidas, e por isso podem ser reaprendidas. O processo é gradual, respeitoso e feito com você presente em cada etapa.</p>
+    </div>
+
+    <!-- Pilar 3 -->
+    <div style="background:var(--az-l);border-radius:14px;padding:26px 24px;margin-bottom:14px">
+      <p style="font-size:20px;margin-bottom:10px">🌙</p>
+      <p style="font-family:var(--s);font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--az-d);margin-bottom:10px">3. Segurança emocional</p>
+      <p style="font-family:var(--s);font-size:18px;font-weight:400;color:var(--te);margin-bottom:10px;line-height:1.35">Sem abandono. Sem rigidez. Sem abrir mão do vínculo</p>
+      <p style="font-size:13px;color:var(--te-m);line-height:1.85">Este método não pede que você se afaste do seu bebê. Pede que você aprenda a estar presente de uma forma diferente — com rituais que transmitem previsibilidade, com constância que gera confiança, e com a clareza de que conduzir não é o oposto de acolher. Sua presença é parte da solução, não o problema.</p>
+    </div>
+
+    <!-- Pilar 4 -->
+    <div style="background:var(--la-l);border-radius:14px;padding:26px 24px;margin-bottom:0">
+      <p style="font-size:20px;margin-bottom:10px">🌙</p>
+      <p style="font-family:var(--s);font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--la-d);margin-bottom:10px">4. Previsibilidade prática</p>
+      <p style="font-family:var(--s);font-size:18px;font-weight:400;color:var(--te);margin-bottom:10px;line-height:1.35">De noites caóticas a uma rotina que cabe na sua vida real</p>
+      <p style="font-size:13px;color:var(--te-m);line-height:1.85">Previsibilidade não significa rigidez. Significa que você e seu bebê passam a conhecer o ritmo dos dias — e esse conhecimento transforma a ansiedade em leveza. Quando o sono deixa de ser uma incógnita, você recupera a capacidade de planejar, de descansar, de estar presente sem o peso da incerteza constante.</p>
+    </div>
+
+  </div>
+
+  <div style="max-width:420px;margin:40px auto 0;text-align:center">
+    <p style="font-family:var(--s);font-style:italic;font-size:20px;font-weight:300;color:var(--az-d);line-height:1.65">O objetivo não é um bebê perfeito.<br>É uma família menos exausta 🤍</p>
+    <p style="font-family:var(--s);font-style:italic;font-size:15px;color:var(--te-s);margin-top:20px;line-height:1.75">E é exatamente isso que você vai aprender dentro do Entre Sonhos e Sonecas.</p>
+  </div>
+</section>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     5. COMO FUNCIONA O MÉTODO
+══════════════════════════════════════ -->
+<div class="bg-w">
+<div class="w">
+<section class="sec">
+  <span class="ey" style="margin-bottom:20px">A estrutura por trás do curso</span>
+  <h2 class="s2 c" style="max-width:400px;margin:0 auto 8px">Como o método<br><em>realmente funciona</em></h2>
+  <p class="si c" style="max-width:380px;margin:0 auto 32px;font-size:15px">Não é uma lista de técnicas. É um percurso com lógica, ordem e propósito.</p>
+  <div style="max-width:460px;margin:0 auto">
+    <div class="met-li">
+      <span class="met-num">I</span>
+      <div>
+        <p class="met-nm">Entender a biologia do sono</p>
+        <p class="met-d">Antes de qualquer mudança, você precisa entender como o sono do seu bebê funciona — ciclos, janelas, drive circadiano, cronotipos. Quando você entende, para de lutar contra a natureza e começa a trabalhar com ela.</p>
+      </div>
+    </div>
+    <div class="met-li">
+      <span class="met-num">II</span>
+      <div>
+        <p class="met-nm">Identificar e reorganizar as associações</p>
+        <p class="met-d">Toda dificuldade de sono tem uma associação por trás — colo, peito, embalo, presença. O curso te ensina a identificar o que está acontecendo e como conduzir a transição de forma gradual e respeitosa.</p>
+      </div>
+    </div>
+    <div class="met-li">
+      <span class="met-num">III</span>
+      <div>
+        <p class="met-nm">Construir uma rotina com previsibilidade</p>
+        <p class="met-d">Não uma rotina rígida e engessada. Uma rotina que respeita o ritmo biológico do bebê e cria previsibilidade para vocês dois — para que o sono deixe de ser uma surpresa e passe a ter uma lógica.</p>
+      </div>
+    </div>
+    <div class="met-li">
+      <span class="met-num">IV</span>
+      <div>
+        <p class="met-nm">Criar segurança emocional no processo</p>
+        <p class="met-d">O método não ignora o bebê — ele te ensina a estar presente de uma forma diferente. Com rituais, com constância, com a certeza de que você está conduzindo, não abandonando.</p>
+      </div>
+    </div>
+    <div class="met-li">
+      <span class="met-num">V</span>
+      <div>
+        <p class="met-nm">Desenvolver autonomia de forma gradual</p>
+        <p class="met-d">A autonomia do sono não é uma meta agressiva — é um processo natural que acontece quando o bebê tem as condições certas. O curso te mostra como dar cada passo no tempo certo, sem pressa e sem forçar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+</div>
+
+<!-- Prova pós-método: resultado concreto -->
+<div class="bg-az">
+<div class="w">
+<section class="sec-sm">
+  <p class="si c" style="max-width:360px;margin:0 auto 24px;font-size:14px;color:var(--te-s)">Quando o método encontra a constância</p>
+  <div class="dp-c" style="max-width:460px;margin:0 auto 14px">
+    <span class="dp-tag">Resultado concreto</span>
+    <p class="dp-tx">"Maria Isabel não acorda de madrugada. Coloco ela no berço acordada, ela pega o paninho e o dedinho — e dorme a noite toda. Nas sonecas também deixo o quarto escuro e ela dorme até o horário previsto."</p>
+    <p class="dp-au">Patrícia · mãe da Maria Isabel, 5 meses</p>
+  </div>
+  <div class="dp-c" style="max-width:460px;margin:0 auto 0">
+    <span class="dp-tag">Agora consigo descansar</span>
+    <p class="dp-tx">"O fim do dia não é mais angustiante. Não preciso mais ficar preocupada com a noite — agora temos previsibilidade. Antes ficava mais de uma hora no quarto e ainda corria o risco de ele acordar antes de eu terminar de cozinhar. Hoje seguimos colhendo os frutos."</p>
+    <p class="dp-au">Aline · mãe do João Rafael, 7 meses</p>
+  </div>
+</section>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     QUEM VAI TE GUIAR NESSE PROCESSO
+══════════════════════════════════════ -->
+<div class="bg-la">
+<div class="w">
+<section class="sec">
+  <div class="dv" style="margin-bottom:28px"></div>
+  <span class="ey" style="margin-bottom:20px">Quem vai te guiar nesse processo</span>
+  <h2 class="s2 c" style="max-width:420px;margin:0 auto 10px">Oi, eu sou a <em>Mayra Klyvia</em></h2>
+  <p class="si c" style="max-width:380px;margin:0 auto 36px;font-size:15px">Especialista em sono infantil. Mãe de três.</p>
+
+  <div style="max-width:460px;margin:0 auto">
+
+    <p class="bd" style="font-size:15px;line-height:2">Antes de ser consultora, fui a mãe que não dormia. Que pesquisava às 3h da manhã, que tentou de tudo, que se sentiu perdida em meio a tantos conselhos contraditórios. Conheço esse lugar por dentro — não por teoria.</p>
+
+    <p class="bd" style="font-size:15px;line-height:2">Foi a partir dessa experiência — e de anos de formação especializada — que entendi que o sono infantil tem estrutura, tem lógica, e com as informações certas, tem solução.</p>
+
+    <div class="pq-blk" style="margin:24px 0">Já acompanhei mais de 300 famílias em todo o Brasil na construção de noites mais leves — sempre com uma abordagem respeitosa, prática e possível para a vida real.</div>
+
+    <!-- Cards de pilares -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:28px">
+      <div style="background:white;border:1px solid var(--az-m);border-radius:12px;padding:18px 16px">
+        <p style="font-size:18px;margin-bottom:8px">🎓</p>
+        <p style="font-family:var(--s);font-size:14px;font-weight:400;color:var(--te);margin-bottom:5px;line-height:1.3">Especialização em sono infantil</p>
+        <p style="font-size:12px;color:var(--te-m);line-height:1.6">Formação técnica com base científica e atualizada.</p>
+      </div>
+      <div style="background:white;border:1px solid var(--az-m);border-radius:12px;padding:18px 16px">
+        <p style="font-size:18px;margin-bottom:8px">🤍</p>
+        <p style="font-family:var(--s);font-size:14px;font-weight:400;color:var(--te);margin-bottom:5px;line-height:1.3">Mãe de três</p>
+        <p style="font-size:12px;color:var(--te-m);line-height:1.6">Vivência real em cada fase do sono — de 0 a 2 anos.</p>
+      </div>
+      <div style="background:white;border:1px solid var(--az-m);border-radius:12px;padding:18px 16px">
+        <p style="font-size:18px;margin-bottom:8px">👶</p>
+        <p style="font-family:var(--s);font-size:14px;font-weight:400;color:var(--te);margin-bottom:5px;line-height:1.3">+300 famílias acompanhadas</p>
+        <p style="font-size:12px;color:var(--te-m);line-height:1.6">Histórias reais. Rotinas diferentes. Um fio condutor em comum.</p>
+      </div>
+      <div style="background:white;border:1px solid var(--az-m);border-radius:12px;padding:18px 16px">
+        <p style="font-size:18px;margin-bottom:8px">🌿</p>
+        <p style="font-family:var(--s);font-size:14px;font-weight:400;color:var(--te);margin-bottom:5px;line-height:1.3">Abordagem respeitosa</p>
+        <p style="font-size:12px;color:var(--te-m);line-height:1.6">Sem métodos rígidos. Sem choro prolongado. Com presença e constância.</p>
+      </div>
+    </div>
+
+    <!-- Fechamento acolhedor -->
+    <div style="background:var(--az-l);border-radius:14px;padding:22px 20px;text-align:center">
+      <p style="font-family:var(--s);font-style:italic;font-size:17px;font-weight:300;color:var(--az-d);line-height:1.8">O <em>Entre Sonhos e Sonecas</em> foi criado para que você tenha acesso ao mesmo cuidado que ofereço nas minhas consultorias — com a clareza, a estrutura e o acolhimento que cada família merece.</p>
+    </div>
+
+  </div>
+</section>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     IMAGINE VIVER NOITES ASSIM
+══════════════════════════════════════ -->
+<div class="bg-w">
+<div class="w">
+<section class="sec c">
+  <div class="dv" style="margin-bottom:28px"></div>
+  <span class="ey" style="margin-bottom:20px">Um dia diferente</span>
+  <h2 class="s2 c" style="max-width:420px;margin:0 auto 16px">Imagine viver<br><em>noites assim…</em></h2>
+  <p class="si c" style="max-width:380px;margin:0 auto 44px;font-size:15px">Não como promessa. Como uma realidade que centenas de mães já estão vivendo — e que tem uma lógica que você pode aprender.</p>
+
+  <div style="max-width:460px;margin:0 auto;text-align:left">
+
+    <div style="display:flex;gap:18px;align-items:flex-start;padding:22px 0;border-bottom:1px solid var(--az-m)">
+      <div style="width:36px;min-width:36px;height:36px;border-radius:50%;background:var(--az-l);display:flex;align-items:center;justify-content:center;font-size:16px">🌙</div>
+      <div>
+        <p style="font-family:var(--s);font-size:17px;font-weight:400;color:var(--te);margin-bottom:6px;line-height:1.35">Colocar seu bebê no berço sem tensão.</p>
+        <p style="font-size:13px;color:var(--te-m);line-height:1.8">Sem o coração acelerado, sem segurar a respiração. Fazer o ritual, sair do quarto — e deixar ele lá. Porque ele já sabe o que vem depois. A casa finalmente desacelerou.</p>
+      </div>
+    </div>
+
+    <div style="display:flex;gap:18px;align-items:flex-start;padding:22px 0;border-bottom:1px solid var(--az-m)">
+      <div style="width:36px;min-width:36px;height:36px;border-radius:50%;background:var(--az-l);display:flex;align-items:center;justify-content:center;font-size:16px">🌬️</div>
+      <div>
+        <p style="font-family:var(--s);font-size:17px;font-weight:400;color:var(--te);margin-bottom:6px;line-height:1.35">Conseguir respirar depois que ele dorme — sem medo do próximo despertar.</p>
+        <p style="font-size:13px;color:var(--te-m);line-height:1.8">Sentar no sofá sem tensão. Soltar os ombros. Existe uma versão de você que não vai dormir calculando quantas horas ainda tem antes de ele chamar de novo.</p>
+      </div>
+    </div>
+
+    <div style="display:flex;gap:18px;align-items:flex-start;padding:22px 0;border-bottom:1px solid var(--az-m)">
+      <div style="width:36px;min-width:36px;height:36px;border-radius:50%;background:var(--az-l);display:flex;align-items:center;justify-content:center;font-size:16px">🍽️</div>
+      <div>
+        <p style="font-family:var(--s);font-size:17px;font-weight:400;color:var(--te);margin-bottom:6px;line-height:1.35">Voltar a jantar em paz.</p>
+        <p style="font-size:13px;color:var(--te-m);line-height:1.8">Com o seu parceiro. Quente. Sem um ouvido no monitor e o coração na mão. Jantar sem medo do próximo despertar — como se o bebê estar dormindo fosse algo normal, não um milagre.</p>
+      </div>
+    </div>
+
+    <div style="display:flex;gap:18px;align-items:flex-start;padding:22px 0;border-bottom:1px solid var(--az-m)">
+      <div style="width:36px;min-width:36px;height:36px;border-radius:50%;background:var(--az-l);display:flex;align-items:center;justify-content:center;font-size:16px">🚿</div>
+      <div>
+        <p style="font-family:var(--s);font-size:17px;font-weight:400;color:var(--te);margin-bottom:6px;line-height:1.35">Tomar um banho sem precisar correr.</p>
+        <p style="font-size:13px;color:var(--te-m);line-height:1.8">Sem sair no meio porque o bebê acordou. Sem ouvir cada barulho com os ouvidos no limite. Só um banho — que você merece desde sempre, e que agora pode ser só seu.</p>
+      </div>
+    </div>
+
+    <div style="display:flex;gap:18px;align-items:flex-start;padding:22px 0;border-bottom:1px solid var(--az-m)">
+      <div style="width:36px;min-width:36px;height:36px;border-radius:50%;background:var(--az-l);display:flex;align-items:center;justify-content:center;font-size:16px">☀️</div>
+      <div>
+        <p style="font-family:var(--s);font-size:17px;font-weight:400;color:var(--te);margin-bottom:6px;line-height:1.35">Sentir que sua rotina não gira apenas em torno do sono.</p>
+        <p style="font-size:13px;color:var(--te-m);line-height:1.8">Voltar a planejar. Sair de casa. Ter um horário seu dentro do dia. Sem que tudo tenha que ser encaixado ao redor de uma janela de soneca.</p>
+      </div>
+    </div>
+
+    <div style="display:flex;gap:18px;align-items:flex-start;padding:22px 0">
+      <div style="width:36px;min-width:36px;height:36px;border-radius:50%;background:var(--az-l);display:flex;align-items:center;justify-content:center;font-size:16px">🤍</div>
+      <div>
+        <p style="font-family:var(--s);font-size:17px;font-weight:400;color:var(--te);margin-bottom:6px;line-height:1.35">Ver seu bebê mais descansado, tranquilo e regulado.</p>
+        <p style="font-size:13px;color:var(--te-m);line-height:1.8">Mais alegre pela manhã. Menos choroso ao longo do dia. Um bebê que descansou de verdade — e que por isso consegue explorar, sorrir, estar presente.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div style="max-width:420px;margin:44px auto 0;padding:28px;background:var(--az-l);border-radius:14px;text-align:center">
+    <p style="font-family:var(--s);font-style:italic;font-size:20px;font-weight:300;color:var(--az-d);line-height:1.65">Porque quando o sono melhora…<br>a maternidade inteira fica mais leve.</p>
+  </div>
+
+  <a href="#oferta" class="cta" style="margin-top:36px">Quero começar essa transformação</a>
+  <p class="cta-n">Abordagem gradual · respeitosa · feita para a vida real</p>
+</section>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     6. VISÃO DE FUTURO
+══════════════════════════════════════ -->
+<div class="bg-te">
+<div class="w">
+<section class="sec c">
+  <div class="dv" style="background:var(--az-m);margin-bottom:28px"></div>
+  <span class="ey" style="color:var(--az-m);margin-bottom:20px">Imagine por um momento</span>
+  <h2 class="s2 c" style="max-width:400px;margin:0 auto 24px;color:var(--ar);font-style:italic">Como seria a sua vida<br>com o sono organizado</h2>
+  <div style="max-width:460px;margin:0 auto">
+    <div class="cine-block">
+      <span class="cine-label">Uma noite comum</span>
+      <p class="cine-scene">Você faz o ritual pré-sono com calma. Coloca seu bebê no berço ainda acordado — e ele adormece. Você sai do quarto. Fecha a porta. A casa está quieta e a noite é sua.</p>
+    </div>
+    <div class="cine-block">
+      <span class="cine-label">Uma soneca no meio do dia</span>
+      <p class="cine-scene">Você sabe mais ou menos quando ela vai acontecer. Coloca no berço, sai — e ele dorme. Você consegue planejar. Tomar banho sem correria. Sentar por alguns minutos sem esperar o choro a qualquer momento.</p>
+    </div>
+    <div class="cine-block">
+      <span class="cine-label">Uma manhã diferente</span>
+      <p class="cine-scene">Você acorda sem aquele peso no corpo. Não perfeitamente descansada — mas descansada o suficiente para estar presente. Para sorrir de verdade para o seu filho quando ele abrir os olhos.</p>
+    </div>
+    <div class="cine-block">
+      <span class="cine-label">Uma relação diferente</span>
+      <p class="cine-scene">Você para de passar a noite com o coração na mão. Para de viver cada fim de dia como sobrevivência. A maternidade começa a ter espaço para leveza — para você e para todos ao redor.</p>
+    </div>
+  </div>
+  <p style="font-family:var(--s);font-style:italic;font-size:19px;color:var(--ar);line-height:1.6;max-width:380px;margin:28px auto 8px">Isso não é um sonho distante.<br>É o que acontece quando o sono se organiza.</p>
+  <p style="font-family:var(--s);font-style:italic;font-size:15px;color:var(--az-m);text-align:center;margin:16px auto 20px;max-width:340px;line-height:1.75">Talvez essa rotina mais leve esteja mais perto do que parece.</p>
+  <a href="#oferta" class="cta" style="margin-top:8px;background:var(--az)">Quero ajudar meu bebê a dormir melhor</a>
+  <p class="cta-n" style="color:var(--ar-d)">Abordagem gradual · sem métodos rígidos · sem choro prolongado</p>
+</section>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     SISTEMA — APRESENTAÇÃO
+══════════════════════════════════════ -->
+<div class="w">
+<section class="sec c">
+  <div class="dv" style="margin-bottom:28px"></div>
+  <span class="ey" style="margin-bottom:20px">O que você vai acessar</span>
+  <h2 class="s2 c" style="max-width:420px;margin:0 auto 14px">Entre Sonhos e Sonecas</h2>
+  <p class="si c" style="max-width:420px;margin:0 auto 12px;font-size:17px">Um percurso completo para organizar o sono do seu bebê</p>
+  <p class="bd c" style="max-width:400px;margin:0 auto 36px;font-size:14px;line-height:1.95">Do entendimento à prática. Da primeira noite à rotina que se sustenta. Um percurso sequencial, com começo, meio e direção — criado para funcionar na sua vida real, no ritmo do seu bebê.</p>
+
+  <!-- O que você encontra aqui -->
+  <div style="max-width:460px;margin:0 auto 36px;text-align:left">
+    <p class="ey" style="text-align:left;margin-bottom:18px;color:var(--te-s)">O que você encontra aqui</p>
+    <ul style="list-style:none">
+      <li style="display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--ar);font-size:14px;color:var(--te-m);line-height:1.65">
+        <span style="color:var(--az-d);flex-shrink:0;font-size:13px;margin-top:2px">✦</span>
+        <span><strong style="font-weight:500;color:var(--te)">Um passo a passo completo</strong> — sequencial, claro, sem deixar lacunas nem te sobrecarregar com informação.</span>
+      </li>
+      <li style="display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--ar);font-size:14px;color:var(--te-m);line-height:1.65">
+        <span style="color:var(--az-d);flex-shrink:0;font-size:13px;margin-top:2px">✦</span>
+        <span><strong style="font-weight:500;color:var(--te)">Organização do sono do dia e da noite</strong> — sonecas, noturno e rotina funcionando juntos, não separados.</span>
+      </li>
+      <li style="display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--ar);font-size:14px;color:var(--te-m);line-height:1.65">
+        <span style="color:var(--az-d);flex-shrink:0;font-size:13px;margin-top:2px">✦</span>
+        <span><strong style="font-weight:500;color:var(--te)">Ajustes por faixa etária</strong> — de 0 a 24 meses, com orientações específicas para cada fase do desenvolvimento.</span>
+      </li>
+      <li style="display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--ar);font-size:14px;color:var(--te-m);line-height:1.65">
+        <span style="color:var(--az-d);flex-shrink:0;font-size:13px;margin-top:2px">✦</span>
+        <span><strong style="font-weight:500;color:var(--te)">Redução de despertares por associação</strong> — entendendo o que mantém seu bebê acordado e como conduzir a mudança com gentileza.</span>
+      </li>
+      <li style="display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--ar);font-size:14px;color:var(--te-m);line-height:1.65">
+        <span style="color:var(--az-d);flex-shrink:0;font-size:13px;margin-top:2px">✦</span>
+        <span><strong style="font-weight:500;color:var(--te)">Condução respeitosa e gradual</strong> — sem métodos rígidos, sem choro prolongado, com presença em cada etapa.</span>
+      </li>
+      <li style="display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--ar);font-size:14px;color:var(--te-m);line-height:1.65">
+        <span style="color:var(--az-d);flex-shrink:0;font-size:13px;margin-top:2px">✦</span>
+        <span><strong style="font-weight:500;color:var(--te)">Autonomia gradual do bebê</strong> — construída com constância, sem rompimento de vínculo.</span>
+      </li>
+      <li style="display:flex;gap:12px;align-items:flex-start;padding:11px 0;font-size:14px;color:var(--te-m);line-height:1.65">
+        <span style="color:var(--az-d);flex-shrink:0;font-size:13px;margin-top:2px">✦</span>
+        <span><strong style="font-weight:500;color:var(--te)">Uma rotina prática e sustentável</strong> — que cabe na sua vida, não o contrário.</span>
+      </li>
+    </ul>
+  </div>
+
+  <div style="background:var(--az-l);border-radius:14px;padding:20px;max-width:420px;margin:0 auto 36px">
+    <p style="font-family:var(--s);font-style:italic;font-size:17px;font-weight:300;color:var(--az-d);line-height:1.8;text-align:center">Não é sobre assistir aulas.<br>É sobre saber o que fazer — e ter segurança para fazer.</p>
+  </div>
+
+  <a href="#oferta" class="cta">Quero conhecer o percurso completo</a>
+  <p class="cta-n">No seu tempo · pelo celular ou computador · acesso por 1 ano</p>
+</section>
+</div>
+
+<!-- ══════════════════════════════════════
+     MÓDULOS
+══════════════════════════════════════ -->
+<div class="w">
+<section class="sec">
+  <span class="ey" style="margin-bottom:20px">O percurso</span>
+  <h2 class="s2 c" style="max-width:380px;margin:0 auto 8px">Etapa a etapa,<br><em>com direção clara</em></h2>
+  <p class="si c" style="max-width:380px;margin:0 auto 36px">Cada etapa foi pensada para que você saiba exatamente onde está e o que fazer a seguir.</p>
+  <div style="max-width:480px;margin:0 auto">
+    <div class="mod-li">
+      <span class="mod-n">01</span>
+      <div>
+        <p class="mod-nm">Comece aqui</p>
+        <p class="mod-d">A filosofia que guia o curso — como ver o choro com outros olhos, a diferença entre acolhimento e permissividade, e por que educar o sono vai muito além de "dormir a noite toda".</p>
+      </div>
+    </div>
+    <div class="mod-li">
+      <span class="mod-n">02</span>
+      <div>
+        <p class="mod-nm">Conceitos fundamentais</p>
+        <p class="mod-d">Fisiologia do sono, drive circadiano, processo homeostático, cronotipos, sinais de sono e rotina por baixos níveis de alerta. Você vai entender como o sono do seu bebê realmente funciona.</p>
+      </div>
+    </div>
+    <div class="mod-li">
+      <span class="mod-n">03</span>
+      <div>
+        <p class="mod-nm">Bebês de 0 a 2 meses</p>
+        <p class="mod-d">Imaturidade neurológica, ajuste de expectativas, pistas circadianas para diferenciar dia e noite, associações positivas e negativas — e como dar oportunidade ao bebê desde o começo.</p>
+      </div>
+    </div>
+    <div class="mod-li">
+      <span class="mod-n">04</span>
+      <div>
+        <p class="mod-nm">Bebês de 3 a 12 meses</p>
+        <p class="mod-d">Autonomia de verdade — rotina livre de janelas de sono, ajuste de ambiente, rituais pré-sono, métodos graduais para adormecer de forma independente e como agir diante de regressões.</p>
+      </div>
+    </div>
+    <div class="mod-li">
+      <span class="mod-n">05</span>
+      <div>
+        <p class="mod-nm">Bebês maiores de 1 ano</p>
+        <p class="mod-d">Não é tarde demais. Método adicional de transição suave para crianças com associação de presença — com persistência, todo bebê é capaz de aprender.</p>
+      </div>
+    </div>
+    <div class="mod-li">
+      <span class="mod-n">06</span>
+      <div>
+        <p class="mod-nm">Bônus</p>
+        <p class="mod-d">Desmame gradual com mamadas ordenadas, cama compartilhada e como desfazê-la, saindo da rotina — e como sobreviver ao primeiro mês de todo esse processo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ══════════════════════════════════════
+     DEPOIMENTOS REAIS
+══════════════════════════════════════ -->
+<div class="bg-w">
+<div class="w">
+<section class="sec">
+  <span class="ey" style="margin-bottom:16px">Histórias reais</span>
+  <h2 class="s2 c" style="max-width:380px;margin:0 auto 8px">O que as mães dizem<br>depois de <em>trilhar esse caminho</em></h2>
+  <p class="si c" style="max-width:360px;margin:0 auto 32px;font-size:15px">Palavras delas, nas mensagens que enviaram.</p>
+
+  <div class="dp-c">
+    <span class="dp-tag">Antes → depois</span>
+    <p class="dp-tx">"Antes eu saía do quarto e ia pegar a tela da babá eletrônica com o coração na mão, com medo de ela estar acordada quando fosse ligar. Agora a gente nina poucos minutos, coloca e ela fica de vez na mesma hora."</p>
+    <p class="dp-au">Sabrina · mãe da Maria Teresa, 6 meses</p>
+  </div>
+
+  <!-- Prova visual: mensagem espontânea -->
+  <div style="background:var(--az-l);border:1px solid var(--az-m);border-radius:14px;padding:20px;max-width:460px;margin:0 auto 16px;text-align:center">
+    <p style="font-size:9px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--az-d);margin-bottom:12px">Mensagem espontânea · Soneca de hoje</p>
+    <p style="font-family:var(--s);font-style:italic;font-size:16px;font-weight:300;color:var(--te-m);line-height:1.75">"Ela dormiu 2h20 sozinha no berço. Nunca tinha acontecido antes. Fui lá conferir se estava respirando 😭🤍"</p>
+    <p style="font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--te-s);margin-top:12px">Mãe da Valentina · 7 meses</p>
+    <p style="font-size:10px;color:var(--az-d);font-style:italic;margin-top:6px">↑ Substitua por print real da mensagem</p>
+  </div>
+
+  <div class="dp-c" style="background:var(--az-l);border-color:var(--az-m)">
+    <span class="dp-tag">O momento que ninguém espera</span>
+    <p class="dp-tx">"A bebê simplesmente tá dormindo desde 11:55. Nunca aconteceu isso. Quando muito ela dormiu 50 minutos em alguns raros cochilos — mas hoje dormiu 50 minutos na primeira soneca, e já tá com quase 2h. Não tô conseguindo fazer mais nada, olhando se ela tá respirando mesmo 😂"</p>
+    <p class="dp-au">Sabrina · mãe da Maria Teresa, 6 meses</p>
+  </div>
+
+  <div class="dp-c">
+    <span class="dp-tag">Primeira noite no próprio quarto</span>
+    <p class="dp-tx">"Foi boa a experiência no quarto. Ela acordou, choramingou um pouco, bebeu água e dormiu de novo. Não passou muito tempo acordada. E também aceitou melhor o Felipe nessa noite."</p>
+    <p class="dp-au">Márcia · mãe da Ana Catarina</p>
+  </div>
+
+  <div class="dp-c">
+    <span class="dp-tag">Leveza no processo</span>
+    <p class="dp-tx">"Valeu cada centavo — está me dando boas noites de sono e descanso durante o dia. Você foi uma luz pra minha vida e família. Tem dias difíceis ainda? Tem. Mas é só a vida acontecendo. Laura dorme muito bem, e eu também."</p>
+    <p class="dp-au">Gabryelle · mãe da Laura, 3 meses</p>
+  </div>
+
+  <div class="dp-c">
+    <span class="dp-tag">Aprendizados que ficam pra vida</span>
+    <p class="dp-tx">"Foram inúmeros benefícios, muitos aprendizados que também aplicaremos nos próximos filhos se assim Deus nos permitir. Sem dúvida valeu muito o esforço. Gratidão pelo suporte."</p>
+    <p class="dp-au">Pais da Elizabeth</p>
+  </div>
+
+</section>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     PARA QUEM É
+══════════════════════════════════════ -->
+<div class="bg-az">
+<div class="w">
+<section class="sec-sm">
+  <span class="ey" style="margin-bottom:24px">Para quem é — e para quem não é</span>
+  <h2 class="s3 c" style="max-width:360px;margin:0 auto 8px">Esse curso <em>é pra você</em> se...</h2>
+  <p style="font-family:var(--s);font-style:italic;font-size:14px;color:var(--te-s);text-align:center;max-width:360px;margin:0 auto 24px;line-height:1.65">Não existe perfil ideal de mãe. Mas existe alinhamento de intenção.</p>
+  <ul class="pq-ul">
+    <li class="pq-li"><span class="ck">✓</span>Você quer ajudar seu bebê a dormir melhor com respeito emocional — sem métodos que ignoram o choro</li>
+    <li class="pq-li"><span class="ck">✓</span>Você busca previsibilidade sem rigidez — uma rotina que existe para ajudar, não para aprisionar</li>
+    <li class="pq-li"><span class="ck">✓</span>Você quer entender o sono do bebê de verdade, não só aplicar técnicas no escuro</li>
+    <li class="pq-li"><span class="ck">✓</span>Você está disposta a ter constância — mesmo nos dias difíceis, mesmo quando parece que não está indo</li>
+    <li class="pq-li"><span class="ck">✓</span>Você quer noites mais leves para toda a família — não só para o bebê</li>
+  </ul>
+  <h2 class="s3 c" style="max-width:360px;margin:32px auto 8px">Esse curso <em>não é pra você</em> se...</h2>
+  <p style="font-family:var(--s);font-style:italic;font-size:14px;color:var(--te-s);text-align:center;max-width:360px;margin:0 auto 24px;line-height:1.65">Sem julgamento — só honestidade.</p>
+  <ul class="pq-ul">
+    <li class="pq-li"><span class="xk">✕</span>Você procura métodos baseados em deixar o bebê chorar sozinho — esse não é o caminho aqui</li>
+    <li class="pq-li"><span class="xk">✕</span>Você espera uma solução instantânea sem nenhum processo — mudança real leva constância</li>
+    <li class="pq-li"><span class="xk">✕</span>Você não está aberta a revisitar rotina e associações — esses são os pontos de partida de qualquer mudança</li>
+  </ul>
+</section>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     CONTRASTE ANTES/DEPOIS — PRÉ-OFERTA
+══════════════════════════════════════ -->
+<div class="bg-az">
+<div class="w">
+<section class="sec-sm">
+  <span class="ey" style="margin-bottom:20px">A diferença que a direção faz</span>
+  <h2 class="s2 c" style="max-width:400px;margin:0 auto 36px">Da exaustão<br>à <em>leveza possível</em></h2>
+
+  <div style="max-width:460px;margin:0 auto">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+
+      <!-- ANTES -->
+      <div style="background:white;border:1px solid var(--ar);border-radius:14px;padding:20px 16px">
+        <p style="font-size:9px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--ar-d);margin-bottom:14px">Hoje</p>
+        <ul style="list-style:none">
+          <li style="font-size:12.5px;color:var(--te-m);line-height:1.65;padding:7px 0;border-bottom:1px solid var(--ar)">Noites caóticas e imprevisíveis</li>
+          <li style="font-size:12.5px;color:var(--te-m);line-height:1.65;padding:7px 0;border-bottom:1px solid var(--ar)">Colo, peito ou embalo para adormecer</li>
+          <li style="font-size:12.5px;color:var(--te-m);line-height:1.65;padding:7px 0;border-bottom:1px solid var(--ar)">Ansiedade quando anoitece</li>
+          <li style="font-size:12.5px;color:var(--te-m);line-height:1.65;padding:7px 0;border-bottom:1px solid var(--ar)">Sonecas curtas e instáveis</li>
+          <li style="font-size:12.5px;color:var(--te-m);line-height:1.65;padding:7px 0">Rotina impossível de planejar</li>
+        </ul>
+      </div>
+
+      <!-- DEPOIS -->
+      <div style="background:var(--az-d);border-radius:14px;padding:20px 16px">
+        <p style="font-size:9px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--az-m);margin-bottom:14px">Com o curso</p>
+        <ul style="list-style:none">
+          <li style="font-size:12.5px;color:var(--ar);line-height:1.65;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.12)">Previsibilidade nas noites e sonecas</li>
+          <li style="font-size:12.5px;color:var(--ar);line-height:1.65;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.12)">Autonomia gradual e respeitosa</li>
+          <li style="font-size:12.5px;color:var(--ar);line-height:1.65;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.12)">Leveza no fim do dia</li>
+          <li style="font-size:12.5px;color:var(--ar);line-height:1.65;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.12)">Sonecas mais longas e estáveis</li>
+          <li style="font-size:12.5px;color:var(--ar);line-height:1.65;padding:7px 0">Rotina que você consegue conduzir</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div style="margin-top:28px;text-align:center">
+      <p style="font-family:var(--s);font-style:italic;font-size:18px;font-weight:300;color:var(--az-d);line-height:1.65">A diferença entre os dois lados<br>é direção. Só isso.</p>
+    </div>
+
+  </div>
+</section>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     TRANSFORMAÇÃO COMPLETA — PRÉ-OFERTA
+══════════════════════════════════════ -->
+<div class="bg-w">
+<div class="w">
+<section class="sec">
+  <span class="ey" style="margin-bottom:20px">Antes de continuar</span>
+  <h2 class="s2 c" style="max-width:400px;margin:0 auto 10px">Isso que você vai ler<br><em>é o que espera por você</em></h2>
+  <p class="si c" style="max-width:360px;margin:0 auto 36px;font-size:15px">Não promessas. Histórias reais — de mães que estavam onde você está agora.</p>
+
+  <div class="dp-c" style="border-left:3px solid var(--az)">
+    <span class="dp-tag">Isso mudou nossa rotina inteira</span>
+    <p class="dp-tx">"O que você faz vai muito além de fazer um bebê dormir bem — mexe com toda a estrutura familiar, melhora tudo, em muitos aspectos. Você mudou nossa rotina, nossa realidade. Obrigada por nos fazer alcançar essa bênção de noites e dias tranquilos."</p>
+    <p class="dp-au">Suelânia · mãe da Olívia, 10 meses</p>
+  </div>
+
+  <div class="dp-c" style="border-left:3px solid var(--az)">
+    <span class="dp-tag">Transformação da mãe + do bebê</span>
+    <p class="dp-tx">"A Laura graças a Deus dorme muito bem, e eu também! Sua consultoria foi uma alegria em minha vida. Valeu cada centavo e está me dando boas noites de sono e também descanso durante o dia. Bebê lindona que hoje dorme com autonomia, dentro da rotina fisiológica e sono noturno sem nenhum despertar."</p>
+    <p class="dp-au">Gabryelle · mãe da Laura, 3 meses</p>
+  </div>
+
+  <div class="dp-c" style="border-left:3px solid var(--az)">
+    <span class="dp-tag">"Agora consigo descansar"</span>
+    <p class="dp-tx">"Tinha muita dúvida e medo de não conseguir. Mas foi a melhor decisão. Após a autonomia de sono da minha filha, mesmo com a demanda aqui em casa, nossos dias têm sido mais tranquilos. Gratidão primeiramente a Deus, depois a você, Mayra!"</p>
+    <p class="dp-au">Luciana · mãe da Maria Isabela</p>
+  </div>
+
+  <div class="dp-c" style="border-left:3px solid var(--az)">
+    <span class="dp-tag">A família inteira dormiu mais kkkk</span>
+    <p class="dp-tx">"Mas muitooo obrigada, Mayra! Tem sido maravilhoso… estamos muito felizes. Henrique também está gostando de dormir mais com certeza 😂"</p>
+    <p class="dp-au">Mãe do Henrique</p>
+  </div>
+
+  <div class="dp-c" style="border-left:3px solid var(--az)">
+    <span class="dp-tag">Resultado prático — 5 meses</span>
+    <p class="dp-tx">"Elizabeth está com 5 meses e já dorme a noite inteira sem despertares, no próprio quarto com total autonomia à noite e nas sonecas também — seguindo uma rotina muito previsível. Hoje ela é uma bebê muito mais alegre e está cada dia mais esperta e disposta para as novas habilidades."</p>
+    <p class="dp-au">Pais da Elizabeth · consultoria iniciada aos 3 meses</p>
+  </div>
+
+  <!-- Callout de prova visual -->
+  <div style="background:var(--az-l);border:1px dashed var(--az-m);border-radius:14px;padding:20px;max-width:460px;margin:16px auto 0;text-align:center">
+    <p style="font-size:9px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--az-d);margin-bottom:8px">📱 Print real · rotina da semana</p>
+    <p style="font-family:var(--s);font-style:italic;font-size:14px;color:var(--te-m);line-height:1.7">↑ Insira aqui um print de babá eletrônica com soneca longa, ou captura de WhatsApp com relato espontâneo. Priorize imagens que mostrem tempo de sono concreto (ex: 2h15 no berço) ou mensagem enviada por emoção — não por solicitação. Uma prova assim, limpa e real, vale mais que dez depoimentos formatados.</p>
+  </div>
+
+  <p style="font-family:var(--s);font-style:italic;font-size:15px;color:var(--az-d);text-align:center;margin:32px auto 0;max-width:340px;line-height:1.75">Você não precisa descobrir tudo sozinha.</p>
+
+</section>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     OFERTA
+══════════════════════════════════════ -->
+<div class="w" id="oferta">
+<section class="sec">
+  <span class="ey" style="margin-bottom:24px">O que você leva</span>
+  <h2 class="s2 c" style="max-width:380px;margin:0 auto 8px">Tudo que você precisa<br>para <em>as noites pararem de pesar</em></h2>
+  <p class="si c" style="max-width:380px;margin:0 auto 32px;font-size:15px">Um percurso completo — do entendimento à rotina que se sustenta — com tudo que a vida real exige para uma mudança que dura.</p>
+
+  <h2 class="s3 c" style="margin-bottom:6px">O percurso completo</h2>
+  <p class="mu c" style="font-style:italic;margin-bottom:18px">6 etapas · do zero aos 24 meses · condução passo a passo</p>
+  <ul class="inc-li" style="max-width:460px;margin:0 auto 28px">
+    <li><span class="ic">✦</span><span><strong style="font-weight:500;color:var(--te)">Ponto de partida:</strong> a filosofia que guia tudo — acolhimento, presença e como ver o sono com outros olhos</span></li>
+    <li><span class="ic">✦</span><span><strong style="font-weight:500;color:var(--te)">Como o sono funciona:</strong> entendendo o ritmo do seu bebê para agir com clareza, não no improviso</span></li>
+    <li><span class="ic">✦</span><span><strong style="font-weight:500;color:var(--te)">Os primeiros dois meses:</strong> ajuste de expectativas, associações e como dar os primeiros passos no caminho certo</span></li>
+    <li><span class="ic">✦</span><span><strong style="font-weight:500;color:var(--te)">De 3 a 12 meses:</strong> rotina prática, autonomia gradual, métodos respeitosos e como atravessar regressões sem perder o fio</span></li>
+    <li><span class="ic">✦</span><span><strong style="font-weight:500;color:var(--te)">Maiores de 1 ano:</strong> não é tarde — transição suave para bebês com associação de presença estabelecida</span></li>
+    <li><span class="ic">✦</span><span><strong style="font-weight:500;color:var(--te)">Situações reais:</strong> desmame gradual, cama compartilhada, saindo da rotina — e como sobreviver aos dias difíceis</span></li>
+  </ul>
+
+  <h2 class="s3 c" style="margin-bottom:8px">+ 3 bônus incluídos</h2>
+  <p class="si c" style="max-width:360px;margin:0 auto 22px;font-size:15px">Cada um existe para resolver um momento real da sua jornada.</p>
+
+  <div class="bn-c">
+    <span class="bn-tg">Bônus 1 · praticidade</span>
+    <p class="bn-nm">Guia de rotina por faixa etária</p>
+    <p class="bn-d">Material visual com janelas de sono e horários orientativos para cada fase — do recém-nascido ao bebê de 2 anos.</p>
+    <p class="bn-w">Para ter sempre à mão quando bater a dúvida às 6h da manhã.</p>
+  </div>
+
+  <div class="bn-c">
+    <span class="bn-tg">Bônus 2 · direção</span>
+    <p class="bn-nm">Checklist de início de processo</p>
+    <p class="bn-d">Passo a passo enxuto para saber exatamente por onde começar — ambiente, rotina, associações, antes de qualquer método.</p>
+    <p class="bn-w">Porque a maior paralisia não é falta de informação — é não saber por onde começar.</p>
+  </div>
+
+  <div class="bn-c">
+    <span class="bn-tg">Bônus 3 · leveza</span>
+    <p class="bn-nm">Aula: o que fazer quando não está indo bem</p>
+    <p class="bn-d">Aula exclusiva para os dias difíceis — quando o bebê regride, quando a constância falha, quando a culpa volta.</p>
+    <p class="bn-w">Porque persistência sem suporte é muito mais difícil.</p>
+  </div>
+
+  <div style="background:var(--br);border:1px solid var(--la);border-radius:14px;padding:22px;max-width:460px;margin:24px auto 0">
+    <p class="mu c" style="font-size:10px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--te-s);margin-bottom:16px">Valor total do que você leva</p>
+    <div class="anc-row"><span>Percurso completo — 6 etapas, do 0 aos 24 meses</span><span class="anc-v">R$ 497</span></div>
+    <div class="anc-row"><span>Bônus 1 — Guia de rotina</span><span class="anc-v">R$ 97</span></div>
+    <div class="anc-row"><span>Bônus 2 — Checklist de início</span><span class="anc-v">R$ 67</span></div>
+    <div class="anc-row"><span>Bônus 3 — Aula dos dias difíceis</span><span class="anc-v">R$ 97</span></div>
+    <div class="anc-tot">
+      <span style="font-size:13px;font-weight:500;color:var(--te)">Valor total</span>
+      <span style="font-family:var(--s);font-size:18px;color:var(--az-d)">R$ 758</span>
+    </div>
+  </div>
+  <p class="si c" style="max-width:360px;margin:18px auto 0;font-size:15px">Você acessa tudo isso por muito menos — porque o objetivo é que esse caminho seja possível para você.</p>
+  <div style="background:var(--az-l);border-radius:12px;padding:18px 20px;max-width:440px;margin:24px auto 0;text-align:center">
+    <p style="font-family:var(--s);font-style:italic;font-size:16px;font-weight:300;color:var(--az-d);line-height:1.75">Uma consultoria particular com Mayra custaria muito mais.<br>Esse percurso é o mesmo cuidado — no seu ritmo, no seu tempo.</p>
+  </div>
+</section>
+</div>
+
+<!-- ══════════════════════════════════════
+     PREÇO
+══════════════════════════════════════ -->
+<div class="bg-te">
+<div class="w">
+<section class="sec c">
+  <span class="ey" style="color:var(--az-m);margin-bottom:20px">Investimento</span>
+  <h2 class="s2 c" style="max-width:380px;margin:0 auto 8px;color:var(--ar);font-style:italic">Entre Sonhos e Sonecas</h2>
+  <p style="font-size:12px;color:var(--ar-d);font-style:italic;margin-bottom:28px;text-align:center">Sistema completo + 3 bônus · acesso por 1 ano</p>
+  <p style="font-size:10px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--ar-d);margin-bottom:6px">Tudo isso por</p>
+  <p class="pr-big"><span>R$</span>347</p>
+  <p style="font-size:13px;color:var(--ar-d);font-style:italic;margin-top:6px">à vista</p>
+  <p style="font-size:12px;color:var(--ar-d);margin-top:4px;margin-bottom:28px">ou 12x de R$ 34,70 no cartão</p>
+  <a href="#" class="cta" style="background:var(--az)">Começar nossa transformação</a>
+  <p class="cta-n" style="color:var(--ar-d)">Acesso imediato após a compra</p>
+  <div class="gar" style="max-width:380px;margin:20px auto 0">
+    <strong>7 dias de garantia incondicional.</strong> Se sentir que o curso não é para você, devolvemos 100% do valor — sem perguntas, sem burocracia.
+  </div>
+  <p style="font-size:12px;color:var(--ar-d);font-style:italic;margin-top:20px;line-height:1.7;text-align:center">
+    Você não precisa ter certeza que vai funcionar.<br>Você só precisa decidir que vale tentar.
+  </p>
+</section>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     FAQ
+══════════════════════════════════════ -->
+<div class="bg-w">
+<div class="w">
+<section class="sec">
+  <span class="ey" style="margin-bottom:20px">Dúvidas frequentes</span>
+  <h2 class="s2 c" style="max-width:380px;margin:0 auto 8px">O que passa pela sua cabeça<br>antes de <em>dar esse passo</em></h2>
+  <p class="si c" style="max-width:360px;margin:0 auto 32px;font-size:15px">Respostas honestas, sem promessas.</p>
+  <div style="max-width:480px;margin:0 auto">
+
+    <div class="fq-it">
+      <button class="fq-btn" onclick="fq(0)" aria-expanded="false">
+        <div style="flex:1">
+          <p class="fq-ml">Sobre choro</p>
+          <p class="fq-q">"Não consigo ouvir meu filho chorar. Tenho medo de que qualquer método cause sofrimento."</p>
+        </div>
+        <i class="ti ti-chevron-down fq-ch" id="ch0"></i>
+      </button>
+      <div class="fq-body" id="fb0">
+        <div class="fq-in">
+          <p class="fq-a">Esse medo é um sinal de quão presente e amorosa você é. A boa notícia é que não existe técnica de choro livre nesse curso. Toda a abordagem é gradual — com sua presença, com rituais, com constância.</p>
+          <div class="pq-blk">Choro pode acontecer em qualquer processo de mudança. Mas existe uma diferença enorme entre acompanhar o choro e ignorá-lo.</div>
+          <div class="fq-nt"><strong>Lembre-se:</strong> educar o sono de forma respeitosa não é ausência de choro. É presença constante em meio a ele.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="fq-it">
+      <button class="fq-btn" onclick="fq(1)" aria-expanded="false">
+        <div style="flex:1">
+          <p class="fq-ml">Sobre dependência</p>
+          <p class="fq-q">"Meu bebê é muito dependente. Ele nunca vai conseguir dormir sem mim."</p>
+        </div>
+        <i class="ti ti-chevron-down fq-ch" id="ch1"></i>
+      </button>
+      <div class="fq-body" id="fb1">
+        <div class="fq-in">
+          <p class="fq-a">A dependência não é um defeito — é uma resposta natural ao ambiente que ele conhece. O curso te mostra como conduzir uma transição gradual, respeitando o ritmo do seu bebê e sem romper o vínculo.</p>
+          <div class="pq-blk">Dependência não é destino. É um ponto de partida.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="fq-it">
+      <button class="fq-btn" onclick="fq(2)" aria-expanded="false">
+        <div style="flex:1">
+          <p class="fq-ml">Sobre hábitos antigos</p>
+          <p class="fq-q">"Meu bebê já acostumou errado faz meses. Ainda tem jeito?"</p>
+        </div>
+        <i class="ti ti-chevron-down fq-ch" id="ch2"></i>
+      </button>
+      <div class="fq-body" id="fb2">
+        <div class="fq-in">
+          <p class="fq-a">Não existe "acostumado errado". Existe um bebê que desenvolveu associações — e que agora você quer ajudar a expandir. O que foi aprendido pode ser reaprendido, em qualquer faixa etária.</p>
+          <div class="fq-nt"><strong>Honestidade:</strong> o curso não promete milagre — promete direção.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="fq-it">
+      <button class="fq-btn" onclick="fq(3)" aria-expanded="false">
+        <div style="flex:1">
+          <p class="fq-ml">Sobre capacidade</p>
+          <p class="fq-q">"Tenho medo de não conseguir aplicar. Já tentei tanta coisa."</p>
+        </div>
+        <i class="ti ti-chevron-down fq-ch" id="ch3"></i>
+      </button>
+      <div class="fq-body" id="fb3">
+        <div class="fq-in">
+          <p class="fq-a">Se tentou de tudo e nada funcionou, provavelmente não foi falta de dedicação. Foi falta de estrutura. O curso foi desenhado para ser aplicável na vida real — sequencial, claro, com bônus para os dias difíceis.</p>
+          <div class="pq-blk">Você não falhou. Você tentou sem as informações certas.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="fq-it">
+      <button class="fq-btn" onclick="fq(4)" aria-expanded="false">
+        <div style="flex:1">
+          <p class="fq-ml">Sobre resultado</p>
+          <p class="fq-q">"Em quanto tempo vejo resultado?"</p>
+        </div>
+        <i class="ti ti-chevron-down fq-ch" id="ch4"></i>
+      </button>
+      <div class="fq-body" id="fb4">
+        <div class="fq-in">
+          <p class="fq-a">Não existe prazo universal — depende da idade, da associação e da constância. Algumas famílias percebem mudanças em uma semana. Outras levam três ou quatro semanas para ver avanços consistentes.</p>
+          <div class="pq-blk">O que o curso garante não é velocidade. É direção.</div>
+          <div class="fq-nt"><strong>Garantia:</strong> 7 dias para acessar e avaliar. Se não sentir que é pra você, devolvemos 100% — sem burocracia.</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     FECHAMENTO EMOCIONAL
+══════════════════════════════════════ -->
+<style>
+.close-wrap{background:linear-gradient(to bottom,var(--cr) 0%,#EDF4F9 100%);padding:72px 0 80px}
+.close-deco{display:flex;align-items:center;gap:14px;justify-content:center;margin-bottom:44px}
+.close-deco-line{flex:1;height:1px;background:linear-gradient(to right,transparent,var(--az-m));max-width:80px;opacity:.6}
+.close-deco-line.r{background:linear-gradient(to left,transparent,var(--az-m))}
+.close-deco-moon{font-size:18px;opacity:.7}
+.close-body{max-width:440px;margin:0 auto}
+.close-p{font-family:var(--s);font-size:19px;font-weight:300;color:var(--te-m);line-height:2.05;margin-bottom:24px}
+.close-p em{font-style:italic;color:var(--az-d)}
+.close-anchor{font-family:var(--s);font-style:italic;font-size:26px;font-weight:300;color:var(--az-d);line-height:1.5;text-align:center;margin:44px 0 10px;display:block;letter-spacing:.01em}
+.close-sig{font-family:var(--s);font-style:italic;font-size:17px;color:var(--te-s);text-align:center;margin-bottom:48px;line-height:1}
+.close-cta-wrap{text-align:center}
+.close-cta{display:inline-block;background:var(--az-d);color:#fff;font-family:var(--n);font-size:11.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;padding:19px 48px;border-radius:3px;text-decoration:none;transition:background .25s,transform .15s;max-width:360px;width:100%}
+.close-cta:hover{background:var(--te);transform:translateY(-1px)}
+.close-cta-sub{font-size:11.5px;color:var(--te-s);margin-top:12px;font-style:italic}
+.close-heart-quote{background:white;border:1px solid var(--az-m);border-radius:16px;padding:28px 26px;margin:0 0 44px;text-align:center;position:relative}
+.close-heart-quote::before{content:'🤍';font-size:22px;display:block;margin-bottom:14px}
+.close-heart-quote p{font-family:var(--s);font-style:italic;font-size:22px;font-weight:300;color:var(--az-d);line-height:1.55}
+.close-p{font-family:var(--s);font-size:19px;font-weight:300;color:var(--te-m);line-height:1.9;margin-bottom:20px}
+</style>
+<div class="close-wrap">
+<div class="w">
+  <div class="close-deco">
+    <span class="close-deco-line"></span>
+    <span class="close-deco-moon">🌙</span>
+    <span class="close-deco-line r"></span>
+  </div>
+
+  <div class="close-body">
+
+    <p class="close-p">Talvez hoje você esteja cansada.<br>Talvez ache que já tentou de tudo.</p>
+
+    <p class="close-p">Mas o sono do seu bebê não precisa continuar sendo assim. Não precisa continuar parecendo uma batalha que você trava toda noite.</p>
+
+    <p class="close-p">Com direção, constância e as informações certas… a rotina começa a respirar.</p>
+
+    <div class="close-heart-quote">
+      <p>E talvez essa seja a primeira noite<br>da sua nova história 🤍</p>
+    </div>
+
+    <span class="close-anchor">Você não precisa de perfeição.<br>Só precisa de um começo.</span>
+    <p class="close-sig">— Com carinho, Mayra</p>
+
+    <div class="close-cta-wrap">
+      <a href="#oferta" class="close-cta">QUERO TRANSFORMAR NOSSAS NOITES</a>
+      <p class="close-cta-sub">R$ 347 à vista · 12x de R$ 34,70 · 7 dias de garantia</p>
+    </div>
+
+  </div>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+
+<!--
+════════════════════════════════════════════════
+INSTRUÇÕES PARA O CHECKOUT — IDENTIDADE EMOCIONAL
+════════════════════════════════════════════════
+
+O checkout deve continuar sendo a mesma experiência da página.
+Não pode parecer frio, técnico ou genérico.
+Abaixo, os elementos que devem estar presentes:
+
+─────────────────────────────────────────────
+FRASE EMOCIONAL NO TOPO (acima do formulário)
+─────────────────────────────────────────────
+Sugestão:
+"Você está a um passo de noites mais leves."
+ou
+"Essa é a decisão que começa a mudar a rotina."
+
+Tom: íntimo, suave, sem pressão.
+
+─────────────────────────────────────────────
+RESUMO CURTO DA TRANSFORMAÇÃO (lado direito ou abaixo do título)
+─────────────────────────────────────────────
+Algo como:
+"Você está levando:
+✦ Percurso completo do sono — 0 a 24 meses
+✦ 3 bônus para os dias reais
+✦ 1 ano de acesso · começa hoje"
+
+─────────────────────────────────────────────
+REFORÇO DE SEGURANÇA (próximo ao botão de compra)
+─────────────────────────────────────────────
+"7 dias de garantia. Se não sentir que é pra você, devolvemos tudo — sem burocracia."
+
+─────────────────────────────────────────────
+LINGUAGEM DO BOTÃO
+─────────────────────────────────────────────
+Em vez de: "Finalizar compra"
+Prefira: "Quero transformar nossas noites" ou "Começar esse caminho"
+
+─────────────────────────────────────────────
+PALETA E TIPOGRAFIA
+─────────────────────────────────────────────
+Manter: fundo claro (#FAFAF7), tipografia Cormorant Garamond para títulos,
+DM Sans para corpo. Azul #275478 como cor principal de destaque.
+Evitar: bordas agressivas, cores saturadas, visual de plataforma genérica.
+
+─────────────────────────────────────────────
+TOM GERAL
+─────────────────────────────────────────────
+Acolhedor · seguro · suave · continuidade emocional da página.
+A mãe deve sentir que ainda está sendo cuidada — não que entrou num sistema.
+════════════════════════════════════════════════
+-->
+<div class="bg-w" style="padding:28px 20px;text-align:center;border-top:1px solid var(--ar)">
+  <p class="mu">© 2025 Entre Sonhos e Sonecas · Mayra Klyvia · Todos os direitos reservados</p>
+</div>
+
+<script>
+function fq(i) {
+  var total = 5;
+  for (var j = 0; j < total; j++) {
+    var b = document.getElementById('fb' + j);
+    var c = document.getElementById('ch' + j);
+    if (j === i) {
+      var isOpen = b.classList.contains('op');
+      b.classList.toggle('op', !isOpen);
+      c.classList.toggle('op', !isOpen);
+    } else {
+      b.classList.remove('op');
+      c.classList.remove('op');
+    }
+  }
+}
+</script>
+
+</body>
+</html>
